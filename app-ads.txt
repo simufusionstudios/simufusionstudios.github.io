@@ -1030,7 +1030,8 @@ yieldmo.com, 3591550211052216798, RESELLER, 6a92c77cfc3d2258
 zmaticoo.com, 5135655, RESELLER
 
 
-
+liftoff.ai,69fafba963ed3b5eefe8d0ed,DIRECT,c107d686becd2d77
+kargo.com,9186,RESELLER,98ccdd9948ed08da
 
 # CAS.ai Updated Nov 30, 2026
 OwnerDomain=cas.ai
